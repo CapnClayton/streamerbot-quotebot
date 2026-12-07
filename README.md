@@ -26,7 +26,7 @@ CI runs on Windows and Ubuntu (Python 3.12-3.14).
 ### Prerequisites
 
 - Python 3.12+
-- Streamerbot installation (for integration)
+- [Streamerbot](https://streamer.bot/) installation (for integration)
 
 ### Setup
 
