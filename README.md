@@ -105,7 +105,7 @@ Adds a new quote with a timestamp and the given metadata. Quote marks in the tex
 
 #### Get a Quote
 ```bash
-python quote_get.py [quote_id]
+python quote_get.py <quote_id>
 ```
 - `quote_get.py` - Returns a random quote
 - `quote_get.py 5` - Returns quote with ID 5
